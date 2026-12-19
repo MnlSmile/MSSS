@@ -8,6 +8,7 @@ setup.py
 test.py
 et
 etlog
+et_log.log
 easytier.log
 __pycache__
 *.__pyc__
